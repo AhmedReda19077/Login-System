@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="shortcut icon" href="./Images/title.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body onload="displayWelcomeUser()">
+    <div id="loader"></div>
+    <nav class="navbar navbar-expand-lg"
+        style="background: rgba(0,0,0,0.6); position: relative; z-index: 10; backdrop-filter: blur(8px);">
+        <div class="container">
+            <a href="#" class="navbar-brand" style="color: #ffd799;">Smart Login</a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link btn"
+                            style="border: 2px solid #ffd799; color: #ffd799; padding: 6px 12px; border-radius: 8px;"
+                            onmouseover="this.style.backgroundColor='#ffd799'; this.style.color='#000';"
+                            onmouseout="this.style.backgroundColor='transparent'; this.style.color='#ffd799';"
+                            onclick="logout()">Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="https://www.pexels.com/download/video/1722697/" type="video/mp4">
+        </video>
+    </div>
+    <div class="container py-5">
+        <div class="welcome-box w-75 p-5 m-auto text-center">
+            <h1 id="userName" class="welcome-anim text-success fs-1 p-5"></h1>
+        </div>
+    </div>
+
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

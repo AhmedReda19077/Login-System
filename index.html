@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="shortcut icon" href="./Images/title.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div id="loader"></div>
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="https://www.pexels.com/download/video/1722697/" type="video/mp4">
+        </video>
+    </div>
+    <div class="container py-5">
+        <div class="w-75 p-5 m-auto text-center form-container">
+            <h2 class="login-title mb-4">Smart Login System</h2>
+            <div class="mb-3">
+                <input type="text" class="form-control input-field bg-transparent text-white" id="loginEmail"
+                    placeholder="Enter your email (example@mail.com)">
+            </div>
+            <div class="mb-3">
+                <input type="password" class="form-control input-field bg-transparent text-white mb-5"
+                    id="loginPassword" placeholder="Enter your password">
+            </div>
+            <p class="text-danger d-none" id="fillMsg">Fill The Inputs First</p>
+            <p class="text-danger d-none" id="wrongMsg">Your Email Or Password Is Incorrect</p>
+            <a onclick="login()" class="btn w-75 mx-auto mb-3 text-decoration-none btn-login" id="loginBtn">Login</a>
+            <p class="text-white">Don't Have An Account?<a href="signUp.html" class="text-info text-decoration-none">
+                    Sign Up</a></p>
+        </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>

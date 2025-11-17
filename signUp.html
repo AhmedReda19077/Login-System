@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="shortcut icon" href="./Images/title.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <div id="loader"></div>
+    <div class="video-background">
+        <video autoplay muted loop id="bgVideo">
+            <source src="https://www.pexels.com/download/video/1722697/" type="video/mp4">
+        </video>
+    </div>
+    <div class="container py-5">
+        <div class="w-75 p-5 m-auto text-center form-container">
+            <h2 class="login-title mb-4">Smart Login System</h2>
+            <div class="mb-3">
+                <input type="text" class="form-control input-field bg-transparent text-white" id="userNameInput"
+                    placeholder="Enter Your Name">
+                <p id="userNameAlert" class="d-none text-danger">Include At Least 3 Letters Starting With Capital</p>
+            </div>
+            <div class="mb-3">
+                <input type="text" class="form-control input-field bg-transparent text-white" id="userEmailInput"
+                    placeholder="Enter your email (example@mail.com)">
+                <p id="userEmailAlert" class="d-none text-danger">(example@mail.com)</p>
+            </div>
+            <div class="mb-3">
+                <input type="password" class="form-control input-field bg-transparent text-white mb-5"
+                    id="userPasswordInput" placeholder="Enter your password">
+                <p id="userPasswordAlert" class="d-none text-danger">You Must Strenth Your Password, From 5 To 15</p>
+            </div>
+            <p class="text-success d-none" id="confirmMsg">Success</p>
+            <p class="text-danger d-none mb-0" id="accountExistMsg">This Account Is Exist ! Try Another One.</p>
+            <p class="text-danger d-none mb-0" id="tryAgainMsg">SignUp Faild ! Try Again</p>
+            <a onclick="signUp()" class="btn w-75 mx-auto mb-3 text-decoration-none btn-login" id="signupBtn">Sign
+                Up</a>
+            <p class="text-white d-block">You Have An Account?<a href="index.html"
+                    class="text-info text-decoration-none">
+                    Sign In</a></p>
+            <a href="index.html" class="d-none btn btn-outline-success text-white w-25 m-auto" id="signin">Sign In</a>
+        </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+</body>
+
+</html>
